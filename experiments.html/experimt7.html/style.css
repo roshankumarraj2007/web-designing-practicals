@@ -1,0 +1,72 @@
+
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 15px 30px;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 0 12px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* Cart and Login */
+.actions a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    background-color: #007bff;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Hover Effect */
+.navbar a:hover {
+    color: yellow;
+}
+
+/* Welcome Section */
+section {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+section h1 {
+    font-size: 35px;
+    color: #333;
+}
+
+section p {
+    font-size: 18px;
+    color: #666;
+}
